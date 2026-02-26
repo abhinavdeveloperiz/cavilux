@@ -1,0 +1,275 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Home - CaviLux{% endblock %}
+
+{% block content %}
+
+
+
+<section class="relative h-[70vh] flex items-center justify-center text-center border-b border-brandDark">
+
+    <!-- Background Image -->
+    <div class="absolute inset-0">
+        <img src="https://t4.ftcdn.net/jpg/02/73/55/33/360_F_273553300_sBBxIPpLSn5iC5vC8FwzFh6BJDKvUeaC.jpg"
+            class="w-full h-full object-cover" alt="Korean skincare products">
+    </div>
+
+    <!-- Overlay -->
+    <div class="absolute inset-0 bg-black/40"></div>
+
+    <!-- Content -->
+    <div class="relative z-10 text-white px-6 max-w-3xl" data-aos="fade-up">
+
+        <h1 class="text-3xl md:text-5xl font-bold leading-tight uppercase">
+            Authentic Korean Skincare & Beauty Essentials
+        </h1>
+
+        <p class="mt-4 text-lg md:text-xl text-gray-200">
+            Discover premium skincare products designed for healthy, glowing skin.
+        </p>
+
+        <div class="mt-6 flex justify-center gap-4 flex-wrap">
+            <a href="/services/" class="bg-brandDark px-6 py-3 rounded-lg font-semibold hover:bg-brandLight transition">
+                Shop Now
+            </a>
+
+            <a href="/contact/"
+                class="border border-white px-6 py-3 rounded-lg hover:bg-white hover:text-black transition">
+                Contact Us
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+
+<section class="w-full overflow-hidden">
+
+    <div class="grid grid-cols-3 md:grid-cols-3">
+
+
+        <!-- Image 2 -->
+        <div class="relative h-[30vh]">
+            <img src="https://pureoilsindia.b-cdn.net/builder/images/gallery/uploaded/Color-Cosmetics-(2000x1400).gif"
+                class="w-full h-full object-cover transform hover:scale-105 transition duration-700">
+            <div class="absolute inset-0 bg-black/20"></div>
+        </div>
+
+
+        <!-- Image 1 -->
+        <div class="relative h-[30vh]">
+            <img src="https://i.pinimg.com/originals/28/97/2a/28972a4870cffccfa9de38912a96db69.gif"
+                class="w-full h-full object-cover transform hover:scale-105 transition duration-700">
+            <div class="absolute inset-0 bg-black/20"></div>
+        </div>
+
+
+
+        <!-- Image 3 -->
+        <div class="relative h-[30vh]">
+            <img src="https://images.squarespace-cdn.com/content/v1/583d0e68e3df281220aa2463/1623191938548-PAACLY1J8ESGKVA45X25/School2.gif"
+                class="w-full h-full object-cover transform hover:scale-105 transition duration-700">
+            <div class="absolute inset-0 bg-black/20"></div>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<section class="py-16 bg-white">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+
+        <!-- LEFT IMAGE -->
+        <div class="flex justify-center overflow-hidden" data-aos="fade-right">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSQv3-UE30ahGuM6sR6CPdedUmLtJGt5n4GA&s"
+                alt="Skincare illustration" class="w-72 md:w-96 rounded-xl">
+        </div>
+
+        <!-- RIGHT CONTENT -->
+        <div data-aos="fade-left">
+
+            <h2 class="text-3xl font-bold text-brandDark mb-6">
+                About CaviLux
+            </h2>
+
+            <p class="text-gray-700 leading-relaxed mb-5 text-justify">
+                Welcome to <strong>CaviLux</strong>, your trusted destination for authentic skincare and cosmetic
+                products.
+            </p>
+
+            <p class="text-gray-700 leading-relaxed mb-6 text-justify">
+                We specialize in premium Korean skincare brands known for advanced formulations and skin-friendly
+                ingredients, along with carefully selected international beauty products.
+            </p>
+
+            <!-- ICON LIST -->
+            <div class="space-y-4">
+
+                <div class="flex items-start gap-3">
+                    <i class="fa-solid fa-check text-brandDark text-xl mt-1"></i>
+                    <p>100% genuine and trusted products</p>
+                </div>
+
+                <div class="flex items-start gap-3">
+                    <i class="fa-solid fa-leaf text-brandDark text-xl mt-1"></i>
+                    <p>Skin-friendly ingredients & safe formulations</p>
+                </div>
+
+                <div class="flex items-start gap-3">
+                    <i class="fa-solid fa-truck-fast text-brandDark text-xl mt-1"></i>
+                    <p>Fast & reliable delivery across Kerala</p>
+                </div>
+
+                <div class="flex items-start gap-3">
+                    <i class="fa-solid fa-heart text-brandDark text-xl mt-1"></i>
+                    <p>Committed to customer satisfaction & trust</p>
+                </div>
+
+            </div>
+
+            <a href="/contact/"
+                class="inline-block mt-8 bg-brandDark text-white px-6 py-3 rounded-lg hover:bg-brandLight transition">
+                Contact Us
+            </a>
+
+        </div>
+
+    </div>
+</section>
+
+
+<section class="py-16 bg-gray-50">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+
+        <h2 class="text-3xl font-bold text-brandDark mb-10" data-aos="fade-up">
+            Why Choose CaviLux
+        </h2>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+
+            <div data-aos="zoom-in">
+                <i class="fa-solid fa-certificate text-4xl text-brandDark mb-4"></i>
+                <h3 class="font-semibold mb-2">100% Authentic</h3>
+                <p class="text-gray-600 text-sm">Guaranteed genuine skincare products.</p>
+            </div>
+
+            <div data-aos="zoom-in" data-aos-delay="100">
+                <i class="fa-solid fa-leaf text-4xl text-brandDark mb-4"></i>
+                <h3 class="font-semibold mb-2">Skin Safe</h3>
+                <p class="text-gray-600 text-sm">Dermatologically safe & gentle ingredients.</p>
+            </div>
+
+            <div data-aos="zoom-in" data-aos-delay="200">
+                <i class="fa-solid fa-truck text-4xl text-brandDark mb-4"></i>
+                <h3 class="font-semibold mb-2">Fast Delivery</h3>
+                <p class="text-gray-600 text-sm">Quick and reliable shipping.</p>
+            </div>
+
+            <div data-aos="zoom-in" data-aos-delay="300">
+                <i class="fa-solid fa-headset text-4xl text-brandDark mb-4"></i>
+                <h3 class="font-semibold mb-2">Support</h3>
+                <p class="text-gray-600 text-sm">Friendly customer support anytime.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="h-[40vh] bg-fixed bg-center bg-cover"
+    style="background-image: url('https://www.conceptsnc.com/wp-content/uploads/2023/12/naj-oleari-studio-concept-still-life.webp');">
+</section>
+
+
+<section class="py-16 bg-white">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+
+        <h2 class="text-3xl font-bold text-brandDark mb-10" data-aos="fade-up">
+            Best Sellers
+        </h2>
+
+        <div class="grid md:grid-cols-3 gap-8">
+
+            <!-- Product 1 -->
+            <div class="shadow-lg rounded-xl p-5 hover:shadow-2xl transition" data-aos="fade-up">
+                <img src="https://aqualogica.in/cdn/shop/files/COLOUREDBG.jpg?v=1719215342&width=1024"
+                    class="mx-auto h-48 w-full object-cover rounded-lg">
+                <h3 class="mt-4 font-semibold">Hydrating Essence</h3>
+                <p class="text-gray-500 text-sm">Deep hydration & glow</p>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="shadow-lg rounded-xl p-5 hover:shadow-2xl transition" data-aos="fade-up" data-aos-delay="150">
+                <img src="https://www.byrdie.com/thmb/JZGHHDx3qcC36J5bnWYm-WMhka0=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/byr-best-facial-essences-tout-a331ef27da6941af889c2fae02c5684a.jpg"
+                    class="mx-auto h-48 w-full object-cover rounded-lg">
+                <h3 class="mt-4 font-semibold">Vitamin C Serum</h3>
+                <p class="text-gray-500 text-sm">Brightens & evens skin tone</p>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="shadow-lg rounded-xl p-5 hover:shadow-2xl transition" data-aos="fade-up" data-aos-delay="300">
+                <img src="https://plumgoodness.com/cdn/shop/files/Plum-Web-Combos_02_959ec1fd-5095-4a96-9037-9dc210d8b932.jpg?v=1736225571&width=1214"
+                    class="mx-auto h-48 w-full object-cover rounded-lg">
+                <h3 class="mt-4 font-semibold">Moisture Cream</h3>
+                <p class="text-gray-500 text-sm">Smooth & nourished skin</p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+
+
+
+<section class="py-16 bg-brandLight">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+
+        <h2 class="text-3xl font-bold text-white mb-10" data-aos="fade-up">
+            What Our Customers Say
+        </h2>
+
+        <div class="grid md:grid-cols-3 gap-8">
+
+            <!-- Testimonial -->
+            <div class="bg-white p-6 rounded-xl shadow" data-aos="fade-up">
+
+                <p class="text-gray-600 italic">
+                    “My skin feels healthier and brighter. Authentic products and fast delivery!”
+                </p>
+                <h4 class="mt-4 font-semibold text-brandDark">Anjali R</h4>
+            </div>
+
+            <div class="bg-white p-6 rounded-xl shadow" data-aos="fade-up" data-aos-delay="150">
+
+                <p class="text-gray-600 italic">
+                    “Best place for Korean skincare in Kerala. Highly recommended!”
+                </p>
+                <h4 class="mt-4 font-semibold text-brandDark">Meera S</h4>
+            </div>
+
+            <div class="bg-white p-6 rounded-xl shadow" data-aos="fade-up" data-aos-delay="300">
+
+                <p class="text-gray-600 italic">
+                    “Genuine products and great service. Will definitely order again.”
+                </p>
+                <h4 class="mt-4 font-semibold text-brandDark">Nithya P</h4>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+
+
+
+
+
+{% endblock %}

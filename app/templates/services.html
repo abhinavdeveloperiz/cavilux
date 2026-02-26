@@ -1,0 +1,177 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Services | CaviLux{% endblock %}
+
+{% block content %}
+
+<!-- ✅ HERO -->
+<section class="relative h-[40vh] flex items-center justify-center text-center">
+    <img src="https://cdn.britannica.com/35/222035-050-C68AD682/makeup-cosmetics.jpg"
+        class="absolute inset-0 w-full h-full object-cover">
+    <div class="absolute inset-0 bg-black/40"></div>
+
+    <div class="relative z-10 text-white" data-aos="fade-up">
+        <h1 class="text-3xl md:text-5xl font-bold">Our Services</h1>
+        <p class="mt-3 text-lg text-gray-200">Premium skincare & beauty solutions</p>
+    </div>
+</section>
+
+<!-- ✅ SERVICE CATEGORIES -->
+<section class="py-16 bg-white">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+
+        <h2 class="text-3xl font-bold text-brandDark mb-12" data-aos="fade-up">
+            What We Offer
+        </h2>
+
+        <div class="grid md:grid-cols-3 gap-8">
+
+            <!-- Product 1 -->
+            <div class="shadow-lg rounded-xl p-5 hover:shadow-2xl transition" data-aos="fade-up">
+                <img src="https://aqualogica.in/cdn/shop/files/COLOUREDBG.jpg?v=1719215342&width=1024"
+                    class="mx-auto h-48 w-full object-cover rounded-lg">
+                <h3 class="mt-4 font-semibold">Hydrating Essence</h3>
+                <p class="text-gray-500 text-sm">Deep hydration & glow</p>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="shadow-lg rounded-xl p-5 hover:shadow-2xl transition" data-aos="fade-up" data-aos-delay="150">
+                <img src="https://www.byrdie.com/thmb/JZGHHDx3qcC36J5bnWYm-WMhka0=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/byr-best-facial-essences-tout-a331ef27da6941af889c2fae02c5684a.jpg"
+                    class="mx-auto h-48 w-full object-cover rounded-lg">
+                <h3 class="mt-4 font-semibold">Vitamin C Serum</h3>
+                <p class="text-gray-500 text-sm">Brightens & evens skin tone</p>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="shadow-lg rounded-xl p-5 hover:shadow-2xl transition" data-aos="fade-up" data-aos-delay="300">
+                <img src="https://plumgoodness.com/cdn/shop/files/Plum-Web-Combos_02_959ec1fd-5095-4a96-9037-9dc210d8b932.jpg?v=1736225571&width=1214"
+                    class="mx-auto h-48 w-full object-cover rounded-lg">
+                <h3 class="mt-4 font-semibold">Moisture Cream</h3>
+                <p class="text-gray-500 text-sm">Smooth & nourished skin</p>
+            </div>
+
+        </div>
+
+
+    </div>
+</section>
+
+<!-- ✅ SKIN CONCERN SOLUTIONS -->
+<section class="py-16 bg-gray-50">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+
+        <h2 class="text-3xl font-bold text-brandDark mb-10" data-aos="fade-up">
+            Solutions for Every Skin Concern
+        </h2>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+
+            <div data-aos="zoom-in">
+                <i class="fa-solid fa-droplet text-3xl text-brandDark mb-3"></i>
+                <p>Dry & Dehydrated Skin</p>
+            </div>
+
+            <div data-aos="zoom-in" data-aos-delay="100">
+                <i class="fa-solid fa-sun text-3xl text-brandDark mb-3"></i>
+                <p>Pigmentation & Dark Spots</p>
+            </div>
+
+            <div data-aos="zoom-in" data-aos-delay="200">
+                <i class="fa-solid fa-face-smile text-3xl text-brandDark mb-3"></i>
+                <p>Acne & Breakouts</p>
+            </div>
+
+            <div data-aos="zoom-in" data-aos-delay="300">
+                <i class="fa-solid fa-star text-3xl text-brandDark mb-3"></i>
+                <p>Dull & Tired Skin</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ✅ WHY SHOP WITH US -->
+<section class="py-16 bg-white text-center">
+    <div class="max-w-6xl mx-auto px-6">
+
+        <h2 class="text-3xl font-bold text-brandDark mb-12" data-aos="fade-up">
+            Why Shop With CaviLux
+        </h2>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+
+            <div data-aos="fade-up">
+                <i class="fa-solid fa-check-circle text-3xl text-brandDark mb-3"></i>
+                <p>100% Authentic Products</p>
+            </div>
+
+            <div data-aos="fade-up" data-aos-delay="100">
+                <i class="fa-solid fa-tags text-3xl text-brandDark mb-3"></i>
+                <p>Competitive Pricing</p>
+            </div>
+
+            <div data-aos="fade-up" data-aos-delay="200">
+                <i class="fa-solid fa-lock text-3xl text-brandDark mb-3"></i>
+                <p>Secure Payments</p>
+            </div>
+
+            <div data-aos="fade-up" data-aos-delay="300">
+                <i class="fa-solid fa-truck text-3xl text-brandDark mb-3"></i>
+                <p>Reliable Delivery</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ✅ HOW TO ORDER -->
+<section class="py-16 bg-brandLight text-white text-center">
+    <div class="max-w-5xl mx-auto px-6">
+
+        <h2 class="text-3xl font-bold mb-10" data-aos="fade-up">
+            How to Order
+        </h2>
+
+        <div class="grid md:grid-cols-3 gap-8">
+
+            <div data-aos="zoom-in">
+                <i class="fa-brands fa-instagram text-4xl mb-3"></i>
+                <p>Browse products on Instagram</p>
+            </div>
+
+            <div data-aos="zoom-in" data-aos-delay="150">
+                <i class="fa-brands fa-whatsapp text-4xl mb-3"></i>
+                <p>Message us on WhatsApp</p>
+            </div>
+
+            <div data-aos="zoom-in" data-aos-delay="300">
+                <i class="fa-solid fa-box text-4xl mb-3"></i>
+                <p>Confirm order & get delivery</p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- ✅ CTA -->
+<section class="py-16 text-center bg-white">
+    <div class="max-w-3xl mx-auto px-6" data-aos="zoom-in">
+
+        <h2 class="text-3xl font-bold text-brandDark mb-4">
+            Ready to Transform Your Skin?
+        </h2>
+
+        <p class="text-gray-600 mb-8">
+            Contact us today and discover skincare that truly works.
+        </p>
+
+        <a href="/contact/" class="bg-brandDark text-white px-8 py-3 rounded-lg hover:bg-brandLight transition">
+            Contact Us
+        </a>
+
+    </div>
+</section>
+
+{% endblock %}

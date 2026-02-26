@@ -1,0 +1,147 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}About Us | CaviLux{% endblock %}
+
+{% block content %}
+
+<!-- ✅ HERO BANNER -->
+<section class="relative h-[40vh] flex items-center justify-center text-center">
+    <img src="https://cdn.britannica.com/35/222035-050-C68AD682/makeup-cosmetics.jpg"
+        class="absolute inset-0 w-full h-full object-cover">
+    <div class="absolute inset-0 bg-black/40"></div>
+
+    <div class="relative text-white z-10" data-aos="fade-up">
+        <h1 class="text-3xl md:text-5xl font-bold">About CaviLux</h1>
+        <p class="mt-3 text-lg text-gray-200">Your trusted skincare & beauty partner</p>
+    </div>
+</section>
+
+<!-- ✅ BRAND STORY -->
+<section class="py-16 bg-white">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+
+        <!-- Image -->
+        <div data-aos="fade-right">
+            <img src="{% static 'images/banner.jpg' %}" class="rounded-2xl shadow-lg">
+        </div>
+
+        <!-- Text -->
+        <div data-aos="fade-left">
+            <h2 class="text-3xl font-bold text-brandDark mb-6">Who We Are</h2>
+
+            <p class="text-gray-700 mb-4 leading-relaxed text-justify">
+                Welcome to <strong>CaviLux</strong>, your trusted online destination for authentic skincare and cosmetic
+                products.
+            </p>
+
+            <p class="text-gray-700 mb-4 leading-relaxed text-justify">
+                We specialize in premium Korean skincare brands known worldwide for advanced formulations and
+                skin-friendly ingredients. Alongside Korean beauty products, we offer a carefully curated selection of
+                trusted international cosmetic brands.
+            </p>
+
+            <p class="text-gray-700 leading-relaxed text-justify">
+                Our goal is simple — to provide 100% genuine, high-quality skincare and beauty products at competitive
+                prices.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ✅ WHY CUSTOMERS TRUST US -->
+<section class="py-16 bg-gray-50 text-center">
+    <div class="max-w-6xl mx-auto px-6">
+
+        <h2 class="text-3xl font-bold text-brandDark mb-12" data-aos="fade-up">
+            Why Customers Trust Us
+        </h2>
+
+        <div class="grid md:grid-cols-4 gap-8">
+
+            <div data-aos="zoom-in">
+                <i class="fa-solid fa-certificate text-4xl text-brandDark mb-4"></i>
+                <h3 class="font-semibold">100% Genuine</h3>
+                <p class="text-gray-600 text-sm">Authenticity guaranteed.</p>
+            </div>
+
+            <div data-aos="zoom-in" data-aos-delay="100">
+                <i class="fa-solid fa-shield-heart text-4xl text-brandDark mb-4"></i>
+                <h3 class="font-semibold">Safe & Reliable</h3>
+                <p class="text-gray-600 text-sm">Carefully sourced & tested.</p>
+            </div>
+
+            <div data-aos="zoom-in" data-aos-delay="200">
+                <i class="fa-solid fa-truck-fast text-4xl text-brandDark mb-4"></i>
+                <h3 class="font-semibold">Fast Delivery</h3>
+                <p class="text-gray-600 text-sm">Quick & reliable shipping.</p>
+            </div>
+
+            <div data-aos="zoom-in" data-aos-delay="300">
+                <i class="fa-solid fa-headset text-4xl text-brandDark mb-4"></i>
+                <h3 class="font-semibold">Customer Support</h3>
+                <p class="text-gray-600 text-sm">Friendly assistance anytime.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ✅ MISSION & VALUES -->
+<section class="py-16 bg-white">
+    <div class="max-w-5xl mx-auto px-6 text-center" data-aos="fade-up">
+
+        <h2 class="text-3xl font-bold text-brandDark mb-8">
+            Our Mission & Values
+        </h2>
+
+        <p class="text-gray-700 leading-relaxed mb-6">
+            We believe skincare is more than beauty — it is self-care, confidence, and healthy living. Whether you need
+            daily essentials, targeted treatments, or makeup products, we help you choose what suits your skin best.
+        </p>
+
+        <p class="text-gray-700 leading-relaxed">
+            Every product we sell is sourced from reliable suppliers to ensure authenticity, safety, and effectiveness.
+        </p>
+
+    </div>
+</section>
+
+<!-- ✅ KERALA TRUST SECTION -->
+<section class="py-16 bg-brandLight text-center text-white">
+    <div class="max-w-4xl mx-auto px-6" data-aos="fade-up">
+
+        <i class="fa-solid fa-location-dot text-4xl mb-4"></i>
+
+        <h2 class="text-3xl font-bold mb-4">Proudly Based in Kerala</h2>
+
+        <p class="leading-relaxed">
+            Based in Kerala, we are committed to providing a smooth online shopping experience,
+            secure payments, and reliable delivery services.
+            Customer satisfaction and trust are at the heart of our business.
+        </p>
+
+    </div>
+</section>
+
+<!-- ✅ CTA SECTION -->
+<section class="py-16 bg-white text-center">
+    <div class="max-w-3xl mx-auto px-6" data-aos="zoom-in">
+
+        <h2 class="text-3xl font-bold text-brandDark mb-4">
+            Your Skin Deserves the Best
+        </h2>
+
+        <p class="text-gray-600 mb-8">
+            Thank you for choosing us as your skincare and beauty partner.
+        </p>
+
+        <a href="/contact/" class="bg-brandDark text-white px-8 py-3 rounded-lg hover:bg-brandLight transition">
+            Contact Us
+        </a>
+
+    </div>
+</section>
+
+{% endblock %}

@@ -1,0 +1,67 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Gallery | CaviLux{% endblock %}
+
+{% block content %}
+
+<!-- HERO -->
+<section class="relative h-[35vh] flex items-center justify-center text-center">
+    <img src="https://t4.ftcdn.net/jpg/02/73/55/33/360_F_273553300_sBBxIPpLSn5iC5vC8FwzFh6BJDKvUeaC.jpg"
+        class="absolute inset-0 w-full h-full object-cover">
+    <div class="absolute inset-0 bg-black/40"></div>
+    <h1 class="relative text-white text-3xl md:text-5xl font-bold">Gallery</h1>
+</section>
+
+<!-- GALLERY GRID -->
+<section class="py-16 bg-white">
+    <div class="max-w-6xl mx-auto px-6">
+
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+
+            <!-- Image -->
+            <img src="https://t4.ftcdn.net/jpg/02/73/55/33/360_F_273553300_sBBxIPpLSn5iC5vC8FwzFh6BJDKvUeaC.jpg"
+                class="gallery-img cursor-pointer rounded-lg">
+
+            <img src="https://t4.ftcdn.net/jpg/02/73/55/33/360_F_273553300_sBBxIPpLSn5iC5vC8FwzFh6BJDKvUeaC.jpg"
+                class="gallery-img cursor-pointer rounded-lg">
+
+            <img src="https://t4.ftcdn.net/jpg/02/73/55/33/360_F_273553300_sBBxIPpLSn5iC5vC8FwzFh6BJDKvUeaC.jpg"
+                class="gallery-img cursor-pointer rounded-lg">
+
+            <img src="https://t4.ftcdn.net/jpg/02/73/55/33/360_F_273553300_sBBxIPpLSn5iC5vC8FwzFh6BJDKvUeaC.jpg"
+                class="gallery-img cursor-pointer rounded-lg">
+
+            <img src="https://t4.ftcdn.net/jpg/02/73/55/33/360_F_273553300_sBBxIPpLSn5iC5vC8FwzFh6BJDKvUeaC.jpg"
+                class="gallery-img cursor-pointer rounded-lg">
+
+            <img src="https://t4.ftcdn.net/jpg/02/73/55/33/360_F_273553300_sBBxIPpLSn5iC5vC8FwzFh6BJDKvUeaC.jpg"
+                class="gallery-img cursor-pointer rounded-lg">
+
+        </div>
+    </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div id="lightbox" class="fixed inset-0 bg-black bg-opacity-80 hidden items-center justify-center z-50">
+    <img id="lightboxImg" class="max-w-full max-h-full rounded-lg">
+</div>
+
+<script>
+    const images = document.querySelectorAll('.gallery-img');
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightboxImg');
+
+    images.forEach(img => {
+        img.addEventListener('click', () => {
+            lightbox.classList.remove('hidden');
+            lightboxImg.src = img.src;
+        });
+    });
+
+    lightbox.addEventListener('click', () => {
+        lightbox.classList.add('hidden');
+    });
+</script>
+
+{% endblock %}

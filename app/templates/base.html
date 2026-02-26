@@ -1,0 +1,205 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{% block title %}Website{% endblock %}</title>
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Tailwind Custom Colors -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brandLight: '#EEBEC6',
+                        brandDark: '#D28A8C',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+    <style>
+        html,
+        body {
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+    </style>
+
+</head>
+
+<body class="bg-white text-gray-800">
+
+    <!-- ✅ NAVBAR -->
+    <nav class="fixed top-0 left-0 w-full bg-white/90 backdrop-blur-sm shadow z-50">
+        <div class="max-w-7xl mx-auto flex justify-between items-center px-6 py-4">
+
+            <!-- Logo -->
+            <a href="/" class="text-2xl font-bold text-brandDark">
+                CaviLux
+            </a>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="/" class="hover:text-brandDark">Home</a>
+                <a href="/about/" class="hover:text-brandDark">About</a>
+                <a href="/services/" class="hover:text-brandDark">Services</a>
+                <a href="/gallery/" class="hover:text-brandDark">Gallery</a>
+                <a href="/contact/" class="hover:text-brandDark">Contact</a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="menuBtn" class="md:hidden text-2xl">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ✅ MOBILE DRAWER -->
+    <div id="mobileMenu"
+        class="fixed top-0 right-[-100%] w-64 h-full bg-white shadow-lg z-50 transition-all duration-300">
+
+        <div class="flex justify-between items-center p-5 border-b">
+            <h2 class="font-bold text-lg">Menu</h2>
+            <button id="closeMenu" class="text-xl">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+
+        <div class="flex flex-col p-6 space-y-6 text-lg">
+            <a href="/" class="mobile-link">Home</a>
+            <a href="/about/" class="mobile-link">About</a>
+            <a href="/services/" class="mobile-link">Services</a>
+            <a href="/gallery/" class="mobile-link">Gallery</a>
+            <a href="/contact/" class="mobile-link">Contact</a>
+        </div>
+    </div>
+
+    <!-- overlay -->
+    <div id="overlay" class="hidden fixed inset-0 bg-black bg-opacity-40 z-40"></div>
+
+
+    <!-- PAGE CONTENT -->
+    <div class="">
+        {% block content %}
+        {% endblock %}
+    </div>
+
+
+    <!-- ✅ WHATSAPP FLOAT BUTTON -->
+    <a href="https://wa.me/917012503400"
+        class="fixed bottom-5 right-5 bg-green-500 text-white p-4 rounded-full shadow-lg text-2xl hover:scale-110 transition">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+
+    <!-- ✅ FOOTER -->
+    <footer class="bg-gray-900 text-white ">
+        <div class="max-w-7xl mx-auto px-6 py-12 grid md:grid-cols-4 gap-8">
+
+            <!-- About -->
+            <div>
+                <h3 class="text-xl font-semibold mb-4 text-brandLight">About</h3>
+                <p class="text-gray-400 text-sm">
+                    We provide premium services with professional quality and trusted experience.
+                </p>
+            </div>
+
+            <!-- Quick Links -->
+            <div>
+                <h3 class="text-xl font-semibold mb-4 text-brandLight">Quick Links</h3>
+                <ul class="space-y-2 text-gray-400">
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/about/">About</a></li>
+                    <li><a href="/services/">Services</a></li>
+                    <li><a href="/gallery/">Gallery</a></li>
+                    <li><a href="/contact/">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact -->
+            <div>
+                <h3 class="text-xl font-semibold mb-4 text-brandLight">Contact</h3>
+                <p class="text-gray-400 flex items-center gap-2">
+                    <i class="fas fa-phone"></i> +91 70125 03400
+                </p>
+                <p class="text-gray-400 flex items-center gap-2 mt-2">
+                    <i class="fas fa-envelope"></i> info@example.com
+                </p>
+            </div>
+
+            <!-- Social -->
+            <div>
+                <h3 class="text-xl font-semibold mb-4 text-brandLight">Follow Us</h3>
+                <div class="flex gap-4 text-xl">
+                    <a href="https://www.instagram.com/cavi.lux?igsh=MTJiZG15NGU5ODdodg=="
+                        class="hover:text-brandLight">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" class="hover:text-brandLight">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                    <a href="#" class="hover:text-brandLight">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="text-center text-gray-500 border-t border-gray-800 py-4 text-sm">
+            © 2026 CaviLux. All rights reserved.
+        </div>
+    </footer>
+
+
+    <!-- Scripts -->
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true,
+        });
+    </script>
+
+    <script>
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const closeMenu = document.getElementById('closeMenu');
+        const overlay = document.getElementById('overlay');
+        const links = document.querySelectorAll('.mobile-link');
+
+        menuBtn.onclick = () => {
+            mobileMenu.style.right = "0";
+            overlay.classList.remove('hidden');
+        };
+
+        closeMenu.onclick = closeDrawer;
+        overlay.onclick = closeDrawer;
+
+        links.forEach(link => link.onclick = closeDrawer);
+
+        function closeDrawer() {
+            mobileMenu.style.right = "-100%";
+            overlay.classList.add('hidden');
+        }
+    </script>
+
+</body>
+
+</html>
